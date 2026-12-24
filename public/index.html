@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Skill Kasası: videoda gördüğün AI skill'lerini kaybetme</title>
+<meta name="description" content="YouTube ve Instagram'da gördüğün AI skill'lerini ve GitHub repolarını tek yerde topla.">
+<meta property="og:title" content="Skill Kasası">
+<meta property="og:description" content="Videoda gördüğün AI skill'lerini tek yerde topla.">
+<meta name="theme-color" content="#1d1b45">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/ikon-192.png">
+<link rel="apple-touch-icon" href="/ikon-192.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="cihaz">
+  <header class="ust">
+    <a class="logo" href="/">Skill Kasası</a>
+    <span id="esitleme" role="status"></span>
+    <button class="metin" id="girisAc">Giriş yap</button>
+    <button class="metin" id="kasaAc">Kasam</button>
+  </header>
+  <div class="on" id="kasaOnu">
+    <h1 id="giris">Videoda gördüğün skill’i kaybetme.</h1>
+    <form id="ekle">
+      <label for="girdi">YouTube, Instagram ya da GitHub linkini at</label>
+      <div class="yuva">
+        <textarea id="girdi" rows="1" maxlength="20000" placeholder="Linki yapıştır" aria-describedby="ipucu"></textarea>
+        <button class="birincil" id="kaydet">Kasaya ekle</button>
+      </div>
+      <p id="ipucu">Videonun açıklamasını olduğu gibi yapıştırırsan içindeki repoları buluruz.</p>
+    </form>
+  </div>
+</div>
+<main>
+  <section id="kasaGorunumu">
+    <div id="bos" hidden>
+      <h2>Rafın boş. Birini koyarak başla</h2>
+      <div class="raf" id="oneriler"></div>
+      <div class="ikili">
+        <div><h2>Telefondan paylaş</h2>
+        <p>Android'de Chrome menüsünden "Ana ekrana ekle"yi seç. Sonra YouTube ya da Instagram'da Paylaş'a basınca listede Skill Kasası çıkar. iPhone'da linki kopyalayıp buraya yapıştır.</p></div>
+        <div><h2>Her cihazda aynı raf</h2>
+        <p>Üye olmadan da kullanabilirsin. Kullanıcı adı ve şifre belirlersen rafın telefonunda ve bilgisayarında aynı olur. E-posta istemiyoruz.</p></div>
+      </div>
+    </div>
+    <div id="dolu" hidden>
+      <div class="arac">
+        <div class="sekmeler" id="durumlar" role="group" aria-label="Duruma göre süz"></div>
+        <div class="arama"><label class="gizli" for="ara">Kasada ara</label><input id="ara" type="search" placeholder="Kasada ara"></div>
+      </div>
+      <div class="haplar" id="etiketler" role="group" aria-label="Etikete göre süz"></div>
+      <div class="raf" id="liste"></div>
+      <div class="ozet"><span id="sayi"></span><button class="metin" id="paylas">Bu listeyi paylaş</button></div>
+    </div>
+  </section>
+  <section id="listeGorunumu" hidden></section>
+</main>
+<dialog id="pencere"></dialog>
+<div id="bildirim" role="status" aria-live="polite"></div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
