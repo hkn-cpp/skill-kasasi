@@ -58,6 +58,10 @@ Bağımlılık yok.
 
 `main` dalına yapılan her push Vercel'de kendiliğinden yayınlanır. Ortam değişkeni ekledikten sonra yeniden yayınlamak gerekir.
 
+## Lisans
+
+Kod [MIT](LICENSE) lisanslıdır. Lagari adı ve logosu lisansın dışındadır.
+
 ---
 
 <p align="center">
