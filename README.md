@@ -22,3 +22,7 @@ Bağımlılık yok. `public/` site, `api/` Vercel fonksiyonları, `supabase/migr
 
 - Kasa tarayıcıda durur ve Supabase'e yedeklenir. Tablolara doğrudan erişim yoktur; `skil_*` fonksiyonları 192 bitlik kasa anahtarı ister, sunucuda yalnızca anahtarın özeti durur.
 - Şifre sunucuya gitmez. Tarayıcı şifreden iki anahtar türetir: biri giriş kanıtı, diğeri kasa anahtarını şifreler (`public/uyelik.js`).
+
+## Yayın
+
+`main` dalına yapılan her push Vercel'de kendiliğinden yayınlanır. Ortam değişkeni ekledikten sonra yeniden yayınlamak gerekir.
