@@ -39,6 +39,13 @@ button { cursor: pointer; }
 #ipucu { margin-top: 10px; font-size: 14px; color: var(--kabuk-soluk); }
 
 main { padding-block: 28px 72px; }
+body { display: flex; flex-direction: column; }
+.alt { margin-top: auto; background: var(--kabuk); color: var(--kabuk-soluk); font-size: 14px; }
+.alt > div { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px; max-width: 1080px; margin: 0 auto; padding: 28px 16px calc(28px + env(safe-area-inset-bottom)); }
+.alt a { display: grid; gap: 8px; text-decoration: none; }
+.alt a:hover span { text-decoration: underline; }
+.alt img { display: block; }
+.alt :focus-visible { outline-color: var(--sari); }
 label { display: block; margin-bottom: 6px; font-size: 14px; font-weight: 600; }
 input, textarea { width: 100%; min-height: 48px; padding: 11px 14px; border: 1px solid #8086a8; border-radius: 6px; background: var(--etiket); }
 textarea { display: block; resize: vertical; }
@@ -118,6 +125,7 @@ summary { min-height: 44px; display: flex; align-items: center; cursor: pointer;
 
 @media (min-width: 760px) {
   .ust, .on, main { padding-inline: 28px; }
+  .alt > div { padding-inline: 28px; }
   .yuva { grid-template-columns: 1fr auto; align-items: center; }
   .yuva .birincil { min-height: 56px; }
   .ikili { grid-template-columns: 1fr 1fr; gap: 48px; }
